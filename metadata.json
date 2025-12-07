@@ -1,0 +1,9 @@
+{
+  "name": "GramSwaraj - UP Digital Governance",
+  "description": "A unified village-level digital governance platform for Uttar Pradesh, facilitating transparency, grievance redressal, and service delivery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
